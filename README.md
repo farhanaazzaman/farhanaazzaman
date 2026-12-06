@@ -3,7 +3,7 @@
 Second-year B.Tech Computer Science student at Manipal University Jaipur with a PCMB background, focused on **computational biology, genomics, and biological data systems**.
 
 - 🔬 **Current Focus:** Building bioinformatics tools and sequence analysis pipelines in Python, Java, and SQL
-- 💻 **Core Stack:** `Python` · `Java` · `C` · `MySQL` · `Biopython` · `Pandas` · `NumPy`
+- 💻 **Core Stack:** `Python` · `Java` · `C` · `MySQL` · `Biopython` 
 - 🎯 **Goal for 2027:** Summer 2027 Research Internship in Computational Biology / Bioinformatics
 - 📫 **Reach me:** farha1770@gmail.com | [LinkedIn](https://www.linkedin.com/in/farhanaazzaman1906)
 <!--
